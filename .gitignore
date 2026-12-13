@@ -1,0 +1,8 @@
+*backups/
+fp-info-cache
+*.kical_prl
+*.bak
+*.lck
+gerbers
+.history
+.history_trim
